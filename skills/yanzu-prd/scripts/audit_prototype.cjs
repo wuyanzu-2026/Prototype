@@ -191,7 +191,8 @@ function resolveJsdom() {
   const candidates = [
     process.env.PROTOTYPE_DOM_MODULE,
     process.env.KAMA_DOM_MODULE,
-    'jsdom'
+    'jsdom',
+    'C:/Users/Administrator/.codex/tmp/kama-cash-dom-validation/node_modules/jsdom'
   ].filter(Boolean);
   for (const mod of candidates) {
     try {
